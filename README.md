@@ -25,8 +25,6 @@ Je m’intéresse surtout à la sécurité des applications et du Web : authenti
 **USTO-MB — Ingénierie en cybersécurité**  
 5e année, semestre 9 · Diplôme prévu en 2027.
 
-La liste détaillée des modules et des moyennes par année pourra être ajoutée à partir de tes relevés, si tu souhaites les publier. Aucun numéro d’étudiant n’est inclus.
-
 ## Me contacter
 
 - [LinkedIn](https://www.linkedin.com/in/adem-hadj-abderrahmane-7755b4320/)
